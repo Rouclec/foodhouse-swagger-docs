@@ -3,7 +3,10 @@ window.onload = function() {
 
   // the following lines will be replaced by docker/configurator, when it runs in a docker-container
   window.ui = SwaggerUIBundle({
-    url: "https://petstore.swagger.io/v2/swagger.json",
+    // url: "https://petstore.swagger.io/v2/swagger.json",
+    urls: [
+      {url: "users.swagger.json", name: "User service"}
+    ],
     dom_id: '#swagger-ui',
     deepLinking: true,
     presets: [
